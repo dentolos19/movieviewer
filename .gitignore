@@ -1,15 +1,14 @@
-# Editor configurations
-.vs/
-.idea/
-
-# Project files
-.gradle/
-.kotlin/
-
-# User files
-local.properties
-
-# Miscellaneous files
 .DS_Store
+.env*
+.gradle/
+.idea/
+.kotlin/
+.playwright-cli/
+.tmp/
 Desktop.ini
 Thumbs.db
+build/
+local.properties
+
+!.env*.template
+!.gitkeep
